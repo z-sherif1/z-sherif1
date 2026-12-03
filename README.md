@@ -3,7 +3,6 @@
 <p align="center">
   <b>Backend Developer</b> · Python · Django · Django REST Framework<br>
   Computer Science student at FCIS, Mansoura University, Egypt<br>
-  Looking for a backend internship
 </p>
 
 <p align="center">
